@@ -45,3 +45,4 @@ Example:
 
 - Metal A-wing, @a-wing, 2026/07/15
         shishuishuia, @shishuishuia, 2026/07/15
+        jiariling，@jiariling-commits,2026/7/15
