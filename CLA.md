@@ -44,7 +44,7 @@ Example:
 -->
 
 - Metal A-wing, @a-wing, 2026/07/15
-- Jackreceive, @jackreceive,2026/07/15
-
 - Harryhou is here @hou0103 ,2016/07/15
 - ikaros, @Proikaros 2026/07/15
+- Jackreceive, @jackreceive,2026/07/15
+- Hakkai, @Hakkai04, 2026/07/15
