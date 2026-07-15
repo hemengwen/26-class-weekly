@@ -45,6 +45,8 @@ Example:
 
 - Metal A-wing, @a-wing, 2026/07/15
 
+        shishuishuia, @shishuishuia, 2026/07/15
+- Lixiaodu, @Lixiaodu, 2026/07/15
 - shishuishuia, @shishuishuia, 2026/07/15
 - Luoluoss2, @luoluoss2, 2026/07/15
 - ff, @housefangfei, 2026/07/15
