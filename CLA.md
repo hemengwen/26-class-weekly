@@ -45,3 +45,5 @@ Example:
 
 - Metal A-wing, @a-wing, 2026/07/15
         shishuishuia, @shishuishuia, 2026/07/15
+
+- BlockAccepted, @ZZheng96, 2026/07/15
