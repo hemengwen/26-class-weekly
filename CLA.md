@@ -44,8 +44,6 @@ Example:
 -->
 
 - Metal A-wing, @a-wing, 2026/07/15
-
-
 - pilina001, @pilina001, 2026/07/15
 - shishuishuia, @shishuishuia, 2026/07/15
 - Lixiaodu, @Lixiaodu, 2026/07/15
@@ -68,3 +66,4 @@ Example:
 - zyfzyf, @zyfzyf12, 2026/07/15
 - Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
 - Metal zxy-coder1089, @zxy-coder1089, 2026/07/15
+- apple WJH-123gif,@wjh,2026/07/15
