@@ -41,7 +41,9 @@ The below-signed are contributors to a code repository that is part of the proje
 Example:
 
 - Metal A-wing, @a-wing, 2026/07/15
--->
+-->-apple WJH-123gif,@wjh,2026/07/15
 
 - Metal A-wing, @a-wing, 2026/07/15
         shishuishuia, @shishuishuia, 2026/07/15
+
+
