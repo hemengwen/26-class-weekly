@@ -57,6 +57,7 @@ Example:
 - Jackreceive, @jackreceive,2026/07/15
 - Hakkai, @Hakkai04, 2026/07/15
 - Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
+<<<<<<< HEAD
 - SHU, @CaiCai1404, 2026/07/15
 - jiariling，@jiariling-commits,2026/7/15
 - stupd329,@stupd329 ,2026/7/15
@@ -67,3 +68,10 @@ Example:
 - Metal zxy-coder1089, @zxy-coder1089, 2026/07/15
 - apple WJH-123gif,@wjh,2026/07/15
 - yunnuy,@yunnuy,2026/07/15
+- GCopilot2026, @GCopilot2026, 2026/ 07/15
+=======
+- EAD- SilverSwirl, @SilverSwirl, 2026/07/15
+- zyfzyf, @zyfzyf12, 2026/07/15
+- GCopilot2026, @GCopilot2026, 2026/07/15
+- GCopilot2026, @GCopolot2026, 2026/07/15
+>>>>>>> 829bf18a4e69bb7c5a82ba9c702ced53790fb348
