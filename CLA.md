@@ -44,7 +44,4 @@ Example:
 -->
 
 - Metal A-wing, @a-wing, 2026/07/15
-<!--
-- Metal X-enge, @X-enge, 2026/07/15
--->
 - Metal X-enge, @x-enge, 2026/07/15
