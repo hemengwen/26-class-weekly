@@ -60,8 +60,4 @@ Example:
 - Jackreceive, @jackreceive,2026/07/15
 - Hakkai, @Hakkai04, 2026/07/15
 - Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
- main
-- 3229923971, @3229923971, 2026/07/15
--jiariling，@jiariling-commits,2026/7/15
-- Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
--stupd329,@stupd329 ,2026/7/15
+- SilverSwirl, @SilverSwirl, 2026/07/15
