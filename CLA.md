@@ -44,4 +44,9 @@ Example:
 -->
 
 - Metal A-wing, @a-wing, 2026/07/15
+cla/yihengzhou97-sketch
+
+- Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
+
         shishuishuia, @shishuishuia, 2026/07/15
+ main
