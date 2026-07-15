@@ -44,6 +44,9 @@ Example:
 -->
 
 - Metal A-wing, @a-wing, 2026/07/15
+        shishuishuia, @shishuishuia, 2026/07/15
+        STUPD329, @stupd329, 2026/07/15
+<!--
  cla/luoluoss2
         shishuishuia, @shishuishuia, 2026/07/15
 - Luoluoss2, @luoluoss2, 2026/07/15
@@ -59,3 +62,6 @@ Example:
 - Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
  main
 - 3229923971, @3229923971, 2026/07/15
+-jiariling，@jiariling-commits,2026/7/15
+- Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
+-stupd329,@stupd329 ,2026/7/15
