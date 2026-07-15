@@ -47,6 +47,7 @@ Example:
 - ff, @housefangfei, 2026/07/15
 - shishuishuia, @shishuishuia, 2026/07/15
 - Harryhou is here @hou0103 ,2016/07/15
+- Xue Kehan, @xiabang, 2026/07/15
 - hemengwen, @hemengwen, 2026/07/15
 - ikaros, @Proikaros 2026/07/15
 - Jackreceive, @jackreceive,2026/07/15
