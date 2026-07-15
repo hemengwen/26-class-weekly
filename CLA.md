@@ -45,5 +45,5 @@ Example:
 
 - Metal A-wing, @a-wing, 2026/07/15
 <!--
-    username:x2enge
+- Metal X-enge, @X-enge, 2026/07/16
 -->
