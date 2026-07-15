@@ -62,5 +62,5 @@ Example:
 - Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
 - EAD- SilverSwirl, @SilverSwirl, 2026/07/15
 - zyfzyf, @zyfzyf12, 2026/07/15
-- GCopilot2026, @GCopilot2026, 2026/7/15
+- GCopilot2026, @GCopilot2026, 2026/07/15
 
