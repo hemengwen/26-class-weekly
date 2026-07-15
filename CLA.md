@@ -44,4 +44,20 @@ Example:
 -->
 
 - Metal A-wing, @a-wing, 2026/07/15
+
+- shishuishuia, @shishuishuia, 2026/07/15
+- Luoluoss2, @luoluoss2, 2026/07/15
+- ff, @housefangfei, 2026/07/15
+- shishuishuia, @shishuishuia, 2026/07/15
+- Harryhou is here @hou0103 ,2016/07/15
+- Xue Kehan, @xiabang, 2026/07/15
+- hemengwen, @hemengwen, 2026/07/15
+- ikaros, @Proikaros 2026/07/15
+- Jackreceive, @jackreceive,2026/07/15
+- Hakkai, @Hakkai04, 2026/07/15
+- Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
+- jiariling，@jiariling-commits,2026/7/15
+- Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
+- stupd329,@stupd329 ,2026/7/15
 - BlockAccepted, @ZZheng96, 2026/07/15
+ main
