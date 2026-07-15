@@ -43,6 +43,7 @@ Example:
 - Metal A-wing, @a-wing, 2026/07/15
 -->
 - Metal A-wing, @a-wing, 2026/07/15
+- Metal X-enge, @x-enge, 2026/07/15
 - pilina001, @pilina001, 2026/07/15
 - shishuishuia, @shishuishuia, 2026/07/15
 - Lixiaodu, @Lixiaodu, 2026/07/15
