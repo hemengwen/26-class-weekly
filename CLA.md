@@ -67,3 +67,4 @@ Example:
 - Metal zxy-coder1089, @zxy-coder1089, 2026/07/15
 - apple WJH-123gif,@wjh,2026/07/15
 - yunnuy,@yunnuy,2026/07/15
+- GCopilot2026, @GCopilot2026, 2026/7/15
