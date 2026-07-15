@@ -44,7 +44,6 @@ Example:
 - Metal A-wing, @a-wing, 2026/07/15
 -->
 - Metal A-wing, @a-wing, 2026/07/15
-
 - Metal X-enge, @x-enge, 2026/07/15
 - pilina001, @pilina001, 2026/07/15
 - shishuishuia, @shishuishuia, 2026/07/15
@@ -78,4 +77,4 @@ Example:
 - GCopilot2026, @GCopolot2026, 2026/07/15
 - dangyujin6-maker, @dangyujin6-maker, 2026/07/15
 - 2322143403w-netizen， @2322143403w-netizen，2026/07/15
-
+- Reed1243, @Reed1243, 2026/07/15
