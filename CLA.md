@@ -41,17 +41,14 @@ The below-signed are contributors to a code repository that is part of the proje
 Example:
 
 - Metal A-wing, @a-wing, 2026/07/15
--->-apple WJH-123gif,@wjh,2026/07/15
+-->
 
 - Metal A-wing, @a-wing, 2026/07/15
- cla/luoluoss2
-        shishuishuia, @shishuishuia, 2026/07/15
-<<<<<<< HEAD
-apple WJH-123gif,@wjh,2026/07/15
-
-=======
+- pilina001, @pilina001, 2026/07/15
+- shishuishuia, @shishuishuia, 2026/07/15
+- Lixiaodu, @Lixiaodu, 2026/07/15
+- shishuishuia, @shishuishuia, 2026/07/15
 - Luoluoss2, @luoluoss2, 2026/07/15
-
 - ff, @housefangfei, 2026/07/15
 - shishuishuia, @shishuishuia, 2026/07/15
 - Harryhou is here @hou0103 ,2016/07/15
@@ -61,5 +58,12 @@ apple WJH-123gif,@wjh,2026/07/15
 - Jackreceive, @jackreceive,2026/07/15
 - Hakkai, @Hakkai04, 2026/07/15
 - Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
- main
->>>>>>> b6b8c61bf6cab78df989e8d50b81390b671a5767
+- SHU, @CaiCai1404, 2026/07/15
+- jiariling，@jiariling-commits,2026/7/15
+- stupd329,@stupd329 ,2026/7/15
+- BlockAccepted, @ZZheng96, 2026/07/15
+- SilverSwirl, @SilverSwirl, 2026/07/15
+- zyfzyf, @zyfzyf12, 2026/07/15
+- Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
+- Metal zxy-coder1089, @zxy-coder1089, 2026/07/15
+- apple WJH-123gif,@wjh,2026/07/15
