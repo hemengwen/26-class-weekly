@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#16a34a"/>
+      <stop offset="100%" style="stop-color:#22c55e"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景圆 -->
+  <circle cx="100" cy="100" r="90" fill="url(#g)"/>
+  <!-- 叶子图标 -->
+  <path d="M100 30 C130 50, 140 80, 100 120 C60 80, 70 50, 100 30Z" fill="#fff" opacity="0.9"/>
+  <!-- 茎 -->
+  <line x1="100" y1="110" x2="100" y2="155" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <!-- 文字 -->
+  <text x="100" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff" font-weight="bold">智能农业</text>
+</svg>
