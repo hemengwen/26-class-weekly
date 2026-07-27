@@ -59,26 +59,5 @@ Example:
 - Jackreceive, @jackreceive,2026/07/15
 - Hakkai, @Hakkai04, 2026/07/15
 - Xiaohongyu51-lgtm, @xiaohongyu51-lgtm, 2026/07/15
-- SHU, @CaiCai1404, 2026/07/15
-- jiariling，@jiariling-commits,2026/7/15
-- stupd329,@stupd329 ,2026/7/15
-- BlockAccepted, @ZZheng96, 2026/07/15
-- SilverSwirl, @SilverSwirl, 2026/07/15 12345612312412451251251251251255125
-- zyfzyf, @zyfzyf12, 2026/07/15
-- tmxc,@ZzzzZhengzb, 2026/07/15
-- Yiheng Zhou, @yihengzhou97-sketch, 2026/07/15
-- Metal zxy-coder1089, @zxy-coder1089, 2026/07/15
-- apple WJH-123gif,@wjh,2026/07/15
-- yunnuy,@yunnuy,2026/07/15
-- GCopilot2026, @GCopilot2026, 2026/ 07/15
-- EAD- SilverSwirl, @SilverSwirl, 2026/07/15
-- zyfzyf, @zyfzyf12, 2026/07/15
-- GCopilot2026, @GCopilot2026, 2026/07/15
-- GCopilot2026, @GCopolot2026, 2026/07/15
-- dangyujin6-maker, @dangyujin6-maker, 2026/07/15
-- 2322143403w-netizen， @2322143403w-netizen，2026/07/15
-- Reed1243, @Reed1243, 2026/07/15
-- 3229923971，@3229923971，2026/07/15
-- ikun，@ikun,2026/07/15
-- Pang Weiye, @pwynb111, 2026/07/15
-- Haoyi Xiong, @Bin-hy, 2026/07/27
+- v, @v, 2026/07/15
+ main
