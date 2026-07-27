@@ -1,0 +1,26 @@
+# 依赖目录和编译产物
+node_modules/
+dist/
+build/
+.env
+*.log
+
+# 硬件编译产物
+*.elf
+*.hex
+*.bin
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 敏感配置（包含密码/密钥）
+secrets.h
+.env.local
+.env.production

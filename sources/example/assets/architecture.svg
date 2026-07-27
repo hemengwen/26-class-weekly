@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+  <!-- 背景 -->
+  <rect width="900" height="520" fill="#fafafa" rx="8"/>
+
+  <!-- 标题 -->
+  <text x="450" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#262626" font-weight="bold">系统架构图</text>
+
+  <!-- 设备层 -->
+  <rect x="30" y="50" width="840" height="100" fill="#e6f7ff" rx="6" stroke="#91d5ff" stroke-width="1"/>
+  <text x="50" y="72" font-family="Arial,sans-serif" font-size="12" fill="#096dd9" font-weight="bold">设备层 (Device Layer)</text>
+
+  <rect x="60" y="84" width="140" height="50" fill="#fff" rx="4" stroke="#bae7ff"/>
+  <text x="130" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#262626" font-weight="bold">ESP32 Node-01</text>
+  <text x="130" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">DHT11 · BH1750 · 土壤</text>
+
+  <rect x="230" y="84" width="140" height="50" fill="#fff" rx="4" stroke="#bae7ff"/>
+  <text x="300" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#262626" font-weight="bold">ESP32 Node-02</text>
+  <text x="300" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">DHT11 · BH1750 · 土壤</text>
+
+  <rect x="400" y="84" width="140" height="50" fill="#fff" rx="4" stroke="#bae7ff"/>
+  <text x="470" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#262626" font-weight="bold">ESP32 Node-03</text>
+  <text x="470" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">DHT11 · BH1750 · 土壤</text>
+
+  <text x="630" y="112" font-family="Arial,sans-serif" font-size="11" fill="#999">...</text>
+
+  <!-- MQTT 箭头 -->
+  <text x="450" y="172" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#595959">▲ MQTT Protocol ▲</text>
+
+  <!-- 通信层 -->
+  <rect x="180" y="180" width="540" height="46" fill="#fff7e6" rx="6" stroke="#ffd591" stroke-width="1"/>
+  <text x="450" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#d46b08" font-weight="bold">MQTT Broker (Mosquitto)</text>
+  <text x="450" y="216" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">消息订阅/发布 · Topic: sensors/+/data</text>
+
+  <text x="450" y="250" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#595959">▼ REST API / WebSocket ▼</text>
+
+  <!-- 服务层 -->
+  <rect x="30" y="258" width="840" height="100" fill="#f6ffed" rx="6" stroke="#b7eb8f" stroke-width="1"/>
+  <text x="50" y="280" font-family="Arial,sans-serif" font-size="12" fill="#389e0d" font-weight="bold">服务层 (Service Layer)</text>
+
+  <rect x="60" y="294" width="230" height="50" fill="#fff" rx="4" stroke="#d9f7be"/>
+  <text x="175" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#262626" font-weight="bold">Node.js + Express API</text>
+  <text x="175" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">RESTful API · 数据写入 · 告警逻辑</text>
+
+  <rect x="320" y="294" width="200" height="50" fill="#fff" rx="4" stroke="#d9f7be"/>
+  <text x="420" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#262626" font-weight="bold">MQTT Subscriber</text>
+  <text x="420" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">订阅传感器数据 · 写入数据库</text>
+
+  <rect x="550" y="294" width="300" height="50" fill="#fff" rx="4" stroke="#d9f7be"/>
+  <text x="700" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#262626" font-weight="bold">Nginx 反向代理</text>
+  <text x="700" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">静态资源 · API 代理 · HTTPS</text>
+
+  <!-- 数据层 -->
+  <rect x="30" y="380" width="840" height="70" fill="#fff0f6" rx="6" stroke="#ffadd2" stroke-width="1"/>
+  <text x="50" y="402" font-family="Arial,sans-serif" font-size="12" fill="#c41d7f" font-weight="bold">数据层 (Data Layer)</text>
+
+  <rect x="60" y="414" width="180" height="28" fill="#fff" rx="4" stroke="#ffd6e7"/>
+  <text x="150" y="433" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#262626">MySQL (业务数据)</text>
+
+  <rect x="260" y="414" width="180" height="28" fill="#fff" rx="4" stroke="#ffd6e7"/>
+  <text x="350" y="433" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#262626">Redis (缓存/Session)</text>
+
+  <rect x="460" y="414" width="180" height="28" fill="#fff" rx="4" stroke="#ffd6e7"/>
+  <text x="550" y="433" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#262626">InfluxDB (时序数据)</text>
+
+  <!-- 展示层 -->
+  <rect x="180" y="462" width="540" height="40" fill="#f9f0ff" rx="6" stroke="#d3adf7" stroke-width="1"/>
+  <text x="450" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#722ed1" font-weight="bold">展示层：React Web Dashboard · 移动端 H5</text>
+  <text x="450" y="495" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#999">Ant Design · ECharts · 实时数据刷新 · 告警推送</text>
+
+  <!-- 占位提示 -->
+  <text x="450" y="518" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#bbb">
+    ⚠ 占位示意图 — 请使用 draw.io / Excalidraw 绘制实际架构图并导出为 PNG
+  </text>
+</svg>
